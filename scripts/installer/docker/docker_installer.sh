@@ -17,6 +17,7 @@ function main(){
         docker-doc
         docker-compose
         docker-compose-v2
+        docker-buildx
         podman-docker
         containerd
         runc

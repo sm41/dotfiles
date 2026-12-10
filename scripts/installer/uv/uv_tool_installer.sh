@@ -1,7 +1,6 @@
 # !/bin/bash
 set -eu
 
-
 uv_tool_package=(
     yt-dlp
     # gallery-dl
@@ -9,7 +8,6 @@ uv_tool_package=(
 
 
 function main(){
-
     for package_name in "${uv_tool_package[@]}"
     do
         [ -z "${package_name}" ] && continue

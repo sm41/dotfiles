@@ -24,7 +24,7 @@
 # --format "(bv[vcodec !~= 'vp0?9'][height<=1080]/bv) + (ba[acodec ~= 'mp?4a?']/ba) / best*"
 # (ba[acodec ~= 'mp?4a?'][format_note *= original]?)
 --format
-  "(bv[vcodec !~= 'vp0?9'][height<=1440]) +
+  "(bv[vcodec !~= 'vp0?9'][height<=2160]) +
     (
       (
         (ba[acodec ~= 'mp?4a?'][language ~= ja]?) +
