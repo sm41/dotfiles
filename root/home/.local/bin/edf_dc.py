@@ -5,7 +5,7 @@ from decimal import Decimal
 
 # GROUPごとの最終ミッション数
 LAST_MISSION = {
-    "st": 147,
+    "st":  147,
     "dlc1": 19,
     "dlc2": 40,
 }
@@ -49,8 +49,8 @@ def main():
         )
 
     # 引数を初期化
-    group = None
-    mode = None
+    group  = None
+    mode   = None
     target = None
 
     # 引数を判定
